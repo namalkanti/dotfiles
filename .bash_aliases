@@ -113,3 +113,31 @@ cmd() {
     printf '%s\n' "$result"
     printf '%s' "$result" | xclip -selection clipboard
 }
+
+#Reverse SSH copy (via RemoteForward 2222 localhost:22)
+#Prefix the originating machine path with ":" (e.g. `rscp file.txt :~/Downloads/` or `rscp :~/file.txt .`)
+rscp() {
+    local port=2222
+    local scp_args=()
+    local had_target=0
+
+    for arg in "$@"; do
+        case "$arg" in
+            :*)
+                had_target=1
+                scp_args+=("localhost:${arg#:}")
+                ;;
+            *)
+                scp_args+=("$arg")
+                ;;
+        esac
+    done
+
+    if [ "$had_target" -eq 0 ]; then
+        echo "rscp: missing local machine target prefixed with ':' (e.g. \":path/to/target\")" >&2
+        return 1
+    fi
+
+    scp -P "$port" "${scp_args[@]}"
+}
+

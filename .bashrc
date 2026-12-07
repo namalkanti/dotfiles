@@ -10,6 +10,7 @@ PS1='[\u@\h \W]\$ '
 #
 # Environment Variables
 export EDITOR='nvim'
+[ -S "${XDG_RUNTIME_DIR:-/run/user/$UID}/gcr/ssh" ] && export SSH_AUTH_SOCK="${XDG_RUNTIME_DIR:-/run/user/$UID}/gcr/ssh"
 
 # Git configuration
 git config --global alias.gr 'log --graph --full-history --all --color --pretty=tformat:"%x1b[31m%h%x09%x1b[32m%d%x1b[0m%x20%s%x20%x1b[33m(%an)%x1b[0m"'
