@@ -134,8 +134,8 @@
           "cost": { "input": 2, "output": 6, "cacheRead": 0.25, "cacheWrite": 0 }
         },
         {
-          "id": "typesafe/jev-1.14",
-          "name": "jev-1.14",
+          "id": "typesafe/jev-1.16",
+          "name": "jev-1.16",
           "input": ["text", "image"],
           "contextWindow": 262144,
           "maxTokens": 4096,

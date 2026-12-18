@@ -1,7 +1,7 @@
 /**
  * Jev Decision Tool Extension
  *
- * Exposes TypeSafe Jev 1.13 via OpenRouter Decisions API (`/api/alpha/decisions`).
+ * Exposes TypeSafe Jev 1.16 via OpenRouter Decisions API (`/api/alpha/decisions`).
  * Provides fast, calibrated probabilities and structured choices (noul, choice, score).
  */
 
@@ -10,7 +10,7 @@ import type { ExtensionAPI } from "@earendil-works/pi-coding-agent";
 import { Type } from "typebox";
 
 const OPENROUTER_DECISIONS_URL = "https://openrouter.ai/api/alpha/decisions";
-const JEV_MODEL = "typesafe/jev-1.14";
+const JEV_MODEL = "typesafe/jev-1.16";
 
 const JevDecideParams = Type.Object({
 	state: Type.Union([Type.String(), Type.Record(Type.String(), Type.Unknown())], {
@@ -57,7 +57,7 @@ export default function (pi: ExtensionAPI) {
 		name: "jev_decide",
 		label: "Jev Decide",
 		description:
-			"Submit a fast, calibrated structured decision or classification query to TypeSafe Jev 1.13 via OpenRouter.",
+			"Submit a fast, calibrated structured decision or classification query to TypeSafe Jev 1.16 via OpenRouter.",
 		parameters: JevDecideParams,
 		async execute(_toolCallId, params, signal, _onUpdate, _ctx) {
 			const apiKey = process.env.OPENROUTER_API_KEY;

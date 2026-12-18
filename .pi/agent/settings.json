@@ -21,7 +21,7 @@
     "openrouter/deepseek/deepseek-v4-pro",
     "openrouter/deepseek/deepseek-v4.1-flash-1017",
     "openrouter/moonshotai/kimi-k3.1-pro",
-    "openrouter/typesafe/jev-1.14"
+    "openrouter/typesafe/jev-1.16"
   ],
   "theme": "dark",
   "packages": [
