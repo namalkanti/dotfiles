@@ -3,6 +3,9 @@
   "defaultProvider": "google",
   "defaultModel": "gemini-3.8-flash",
   "defaultThinkingLevel": "low",
+  "modelThinkingLevels": {
+    "ollama/qwen3.8:27b-mlx": "off"
+  },
   "enabledModels": [
     "anthropic/claude-haiku-5-5",
     "anthropic/claude-sonnet-5-5",
@@ -21,7 +24,8 @@
     "openrouter/deepseek/deepseek-v4-pro",
     "openrouter/deepseek/deepseek-v4.1-flash-1017",
     "openrouter/moonshotai/kimi-k3.1-pro",
-    "openrouter/typesafe/jev-1.16"
+    "openrouter/typesafe/jev-1.16",
+    "ollama/qwen3.8:27b-mlx"
   ],
   "theme": "dark",
   "packages": [
