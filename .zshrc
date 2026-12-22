@@ -180,8 +180,5 @@ elif [[ "$OSTYPE" == "darwin"* ]]; then
     bindkey "^R" history-incremental-search-backward
 fi
 
-# Ollama
-export OLLAMA_API_BASE=http://100.125.87.85:11434
-
 # Local overrides
 [ -f "$HOME/.zshenv.local" ] && source "$HOME/.zshenv.local"
