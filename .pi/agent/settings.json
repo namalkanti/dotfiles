@@ -20,9 +20,7 @@
     "google/gemini-4-neon",
     "google/gemini-helium",
     "openrouter/qwen/qwen4-max",
-    "openrouter/qwen/qwen3.8-flash",
-    "openrouter/deepseek/deepseek-v4-pro",
-    "openrouter/deepseek/deepseek-v4.1-flash-1017",
+    "openrouter/deepseek/deepseek-v4.1-flash",
     "openrouter/moonshotai/kimi-k3.1-pro",
     "openrouter/typesafe/jev-1.16",
     "ollama/qwen3.8:27b-mlx"

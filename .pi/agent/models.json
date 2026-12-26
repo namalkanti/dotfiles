@@ -83,14 +83,6 @@
           }
         },
         {
-          "id": "deepseek/deepseek-v4-pro-0813",
-          "name": "deepseek-v4-pro",
-          "reasoning": true,
-          "contextWindow": 1048576,
-          "maxTokens": 131072,
-          "cost": { "input": 1.122, "output": 3.366, "cacheRead": 0.0374, "cacheWrite": 0 }
-        },
-        {
           "id": "deepseek/deepseek-v4.1-flash",
           "name": "deepseek-v4.1-flash",
           "reasoning": true,
