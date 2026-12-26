@@ -60,15 +60,6 @@
     "openrouter": {
       "models": [
         {
-          "id": "google/gemini-4-argon",
-          "name": "Gemini 4 Argon",
-          "reasoning": true,
-          "input": ["text", "image"],
-          "contextWindow": 1048576,
-          "maxTokens": 65536,
-          "cost": { "input": 2, "output": 10, "cacheRead": 0.1, "cacheWrite": 0 }
-        },
-        {
           "id": "qwen/qwen3.7-plus",
           "name": "qwen3.7-plus",
           "reasoning": true,
